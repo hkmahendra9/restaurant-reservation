@@ -1,0 +1,60 @@
+
+.formGroup {
+    flex: 1;
+    position: relative;
+  }
+  
+  .formGroup label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333333;
+  }
+  
+  .dropdownButton {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-size: 15px;
+    color: #333333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .dropdownButton:disabled {
+    background-color: #eeeeee;
+    cursor: not-allowed;
+    color: #999999;
+  }
+  
+  .dropdownList {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 220px;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 0;
+    margin: 4px 0 0;
+    list-style: none;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  }
+  
+  .dropdownList li {
+    padding: 11px 12px;
+    cursor: pointer;
+    color: #333333;
+  }
+  
+  .dropdownList li:hover {
+    background-color: #eeeeee;
+  }
+  

@@ -1,0 +1,12 @@
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+  }
+  
+  @media (max-width: 768px) {
+    .app {
+      overflow-x: hidden;
+    }
+  }
+  

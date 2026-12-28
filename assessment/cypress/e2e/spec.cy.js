@@ -1,7 +1,7 @@
 
 describe('Restaurant Reservation', () => {
   beforeEach(() => {
-    cy.visit('http://localhost:3000/'); // Adjust the URL to match your application
+    cy.visit('http://65.2.81.144:8081/'); // Adjust the URL to match your application
   });
 
   it('verifies location filter components are visible', () => {
@@ -73,7 +73,7 @@ describe('Restaurant Reservation', () => {
   
   it('should render the My Bookings page with header correctly', () => {
     // Navigate to the "My Bookings" page
-    cy.visit('http://localhost:3000/my-bookings'); // Replace with the actual URL for the My Bookings page
+    cy.visit('http://65.2.81.144:8081/my-bookings'); // Replace with the actual URL for the My Bookings page
     cy.get('h1').contains('My Bookings')
   });
 
@@ -96,7 +96,7 @@ describe('Restaurant Reservation', () => {
       win.localStorage.setItem('bookings', JSON.stringify(mockBookings));
     });
   
-    cy.visit('http://localhost:3000/my-bookings'); // Replace with actual My Bookings URL
+    cy.visit('http://65.2.81.144:8081/my-bookings'); // Replace with actual My Bookings URL
   
     cy.get('h3')
       .contains('Austin Food Expo', { timeout: 5000 })

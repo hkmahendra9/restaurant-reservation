@@ -1,0 +1,35 @@
+
+.home {
+    width: 100%;
+  }
+  
+  .searchSection {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px 24px;
+    text-align: center;
+  }
+  
+  .searchSection h2 {
+    margin-bottom: 12px;
+    color: #222222;
+    font-size: 28px;
+  }
+  
+  .searchSection p {
+    margin-bottom: 25px;
+    color: #666666;
+    font-size: 16px;
+  }
+  
+  @media (max-width: 650px) {
+    .searchSection {
+      margin: 25px auto;
+      padding: 20px 16px;
+    }
+  
+    .searchSection h2 {
+      font-size: 22px;
+    }
+  }
+  

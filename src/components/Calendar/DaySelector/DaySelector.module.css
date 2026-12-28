@@ -1,0 +1,47 @@
+
+.daySelector {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 10px 2px;
+  }
+  
+  .dayButton {
+    min-width: 65px;
+    padding: 12px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #333333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .dayButton:hover {
+    border-color: #e76f51;
+  }
+  
+  .dayButton strong {
+    font-size: 20px;
+  }
+  
+  .dayButton span {
+    font-size: 12px;
+  }
+  
+  .selected {
+    background: #e76f51;
+    border-color: #e76f51;
+    color: #ffffff;
+  }
+  
+  .selected:hover {
+    background: #d85f43;
+    border-color: #d85f43;
+  }
+  

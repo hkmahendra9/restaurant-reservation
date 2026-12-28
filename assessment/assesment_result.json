@@ -1,0 +1,8 @@
+{
+    "Test Case 1: Restaurant Reservation - verifies location filter components are visible": "TEST_STATUS_SUCCESS",
+    "Test Case 2: Restaurant Reservation - displays restaurant search results after selecting location": "TEST_STATUS_SUCCESS",
+    "Test Case 3: Restaurant Reservation - shows reservation button on restaurant cards": "TEST_STATUS_SUCCESS",
+    "Test Case 4: Restaurant Reservation - displays time slots and date options when booking a restaurant": "TEST_STATUS_SUCCESS",
+    "Test Case 5: Restaurant Reservation - should render the My Bookings page with header correctly": "TEST_STATUS_SUCCESS",
+    "Test Case 6: Restaurant Reservation - should maintain restaurant booking data in localStorage across page refreshes": "TEST_STATUS_SUCCESS"
+}

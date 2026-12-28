@@ -1,0 +1,25 @@
+
+.calendar {
+    width: 100%;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+  }
+  
+  .calendar h3 {
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #222222;
+  }
+  
+  @media (max-width: 480px) {
+    .calendar {
+      padding: 12px;
+    }
+  
+    .calendar h3 {
+      font-size: 18px;
+    }
+  }
+  
