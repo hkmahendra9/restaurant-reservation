@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import styles from "./SearchBar.module.css";
 
-const API = "";
+const API = "https://restaurantdata.onrender.com";
 
 function getArray(data) {
   if (Array.isArray(data)) return data;
